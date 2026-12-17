@@ -9,6 +9,7 @@ ALLOWED = {
     "trader-screener",
     "trader-alerts",
     "trader-risk",
+    "timesfm-forecasting",
 }
 
 def list_skills():
