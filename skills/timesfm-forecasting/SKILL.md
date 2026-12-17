@@ -509,3 +509,8 @@ df = pd.read_csv('examples/covariates-forecasting/output/sales_with_covariates.c
 assert len(df) == 108, f'Expected 108 rows, got {len(df)}'
 print('Covariates: PASS')"
 ```
+
+
+## ADHEERA AI integration boundary
+
+In ADHEERA AI this skill is for offline time-series forecasting research and model evaluation only. Forecast outputs are uncertain estimates, not trading signals or guarantees. Do not connect this skill to broker APIs, order placement, position sizing, automated execution, or Discord trade commands. Keep any market-data experiments offline and clearly label outputs as research forecasts.
