@@ -120,7 +120,8 @@ class Handler(BaseHTTPRequestHandler):
                 "trader-analyst",
                 "trader-screener",
                 "trader-alerts",
-                "trader-risk"
+                "trader-risk",
+                "timesfm-forecasting"
             ]
             skills = []
             for name in names:
